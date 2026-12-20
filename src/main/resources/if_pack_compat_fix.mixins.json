@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ifpackcompatfix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.ifpackcompatfix.mixin.IfPackCompatFixMixinPlugin",
+  "mixins": [
+    "TagLoaderMixin",
+    "RecipeManagerMixin",
+    "EmiLootSenderMixin"
+  ],
+  "client": [
+    "EmiLootReceiverMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
