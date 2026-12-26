@@ -10,7 +10,7 @@
 
 ### 主要功能
 - **配方与标签错误修复**：修复兼容数据包加载过程中出现的配方（recipe）和标签（tag）加载报错。
-- **EMI Loot 崩溃修复**：修复 `EMI Loot` 箱子战利品网络包解码崩溃问题。
+- **EMI Loot 崩溃修复**：修复 **[EMI Loot](https://modrinth.com/mod/emi-loot)** 箱子战利品网络包解码崩溃问题。
 
 ### 构建方式
 ```powershell
@@ -30,7 +30,7 @@ A modpack compatibility fix mod for **Minecraft 1.21.1 (NeoForge 21.1.267)**.
 
 ### Key Features
 - **Recipe & Tag Loading Fixes**: Fixes recipe and tag loading errors caused by compatibility packs.
-- **EMI Loot Crash Fix**: Fixes chest loot packet decoding crashes in `EMI Loot`.
+- **EMI Loot Crash Fix**: Fixes chest loot packet decoding crashes in **[EMI Loot](https://modrinth.com/mod/emi-loot)**.
 
 ### Build & Run
 ```powershell
